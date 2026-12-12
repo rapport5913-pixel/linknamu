@@ -16,14 +16,14 @@ export default function ProfileHeader({
       <Image
         src={avatarSrc}
         alt={`${name} 프로필 사진`}
-        width={144}
-        height={144}
+        width={128}
+        height={128}
         unoptimized
         priority
-        className="h-36 w-36 rounded-full object-cover ring-2 ring-neutral-200 dark:ring-neutral-700"
+        className="h-32 w-32 rounded-full object-cover shadow-[0_12px_28px_-6px_rgba(160,80,30,0.35),0_4px_8px_rgba(160,80,30,0.15),inset_0_-4px_8px_rgba(0,0,0,0.12)] ring-[5px] ring-white/80 dark:ring-white/15"
       />
-      <h1 className="mt-5 text-xl font-bold">{name}</h1>
-      <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+      <h1 className="mt-6 text-2xl font-bold tracking-tight">{name}</h1>
+      <p className="mt-2 max-w-xs text-balance text-sm leading-relaxed opacity-65">
         {bio}
       </p>
     </header>
